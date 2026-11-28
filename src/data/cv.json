@@ -15,6 +15,20 @@
       ]
     },
     {
+      "id": "honors",
+      "title": { "en": "Honors & Awards", "zh": "榮譽與獎項" },
+      "items": [
+        {
+          "heading": {
+            "en": "Honorable Mention, NCHC HiPAC Supercomputing Competition",
+            "zh": "國網盃超算競賽 HiPAC 佳作"
+          },
+          "dates": "2026",
+          "details": []
+        }
+      ]
+    },
+    {
       "id": "service",
       "title": { "en": "Service", "zh": "學術服務" },
       "items": [

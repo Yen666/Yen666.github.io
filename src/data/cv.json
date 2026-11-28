@@ -13,6 +13,34 @@
           "details": []
         }
       ]
+    },
+    {
+      "id": "service",
+      "title": { "en": "Service", "zh": "學術服務" },
+      "items": [
+        {
+          "heading": {
+            "en": "Reviewer, ICASSP (4 papers)",
+            "zh": "ICASSP 審稿人（審閱 4 篇論文）"
+          },
+          "dates": "2026",
+          "details": []
+        }
+      ]
+    },
+    {
+      "id": "activities",
+      "title": { "en": "Activities", "zh": "活動" },
+      "items": [
+        {
+          "heading": {
+            "en": "Participant, YC Startup School Taipei",
+            "zh": "YC Startup School Taipei 學員"
+          },
+          "dates": "2026",
+          "details": []
+        }
+      ]
     }
   ]
 }
